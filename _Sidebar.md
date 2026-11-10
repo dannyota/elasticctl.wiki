@@ -1,0 +1,23 @@
+**[Home](Home)**
+
+**Start here**
+
+- [Getting Started](Getting-Started)
+- [Configuration](Configuration)
+- [CLI](CLI)
+
+**Guides**
+
+- [Rules as Code](Rules-as-Code)
+- [Rules](Rules)
+- [Exceptions](Exceptions)
+- [Search](Search)
+- [Alerts and Cases](Alerts-and-Cases)
+- [Data Views and Dashboards](Data-Views-and-Dashboards)
+- [Fleet](Fleet)
+- [MCP](MCP)
+
+**Reference**
+
+- [Security](Security)
+- [Limitations](Limitations)
