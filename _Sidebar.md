@@ -16,6 +16,7 @@
 - [Data Views and Dashboards](Data-Views-and-Dashboards)
 - [Fleet](Fleet)
 - [MCP](MCP)
+- [MCP Mutations](MCP-Mutations)
 
 **Reference**
 

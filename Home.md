@@ -32,6 +32,8 @@ install method puts both names on `PATH`.
   Saved Objects bundles.
 - [Fleet](Fleet): agent policies and integration policies.
 - [MCP](MCP): serve read-only tools to an MCP client.
+- [MCP Mutations](MCP-Mutations): let an MCP client toggle rules after a
+  person confirms each change.
 
 ## Reference
 
