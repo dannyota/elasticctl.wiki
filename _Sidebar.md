@@ -17,6 +17,7 @@
 - [Fleet](Fleet)
 - [MCP](MCP)
 - [MCP Mutations](MCP-Mutations)
+- [MCP Mutation Kinds](MCP-Mutation-Kinds)
 
 **Reference**
 
