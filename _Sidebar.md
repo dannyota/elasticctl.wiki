@@ -11,6 +11,7 @@
 - [Rules as Code](Rules-as-Code)
 - [Rules](Rules)
 - [Exceptions](Exceptions)
+- [Value Lists](Value-Lists)
 - [Search](Search)
 - [Alerts and Cases](Alerts-and-Cases)
 - [Data Views and Dashboards](Data-Views-and-Dashboards)
